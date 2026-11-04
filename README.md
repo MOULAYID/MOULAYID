@@ -17,6 +17,18 @@ I’m a **Data Analyst** with a Master’s in Data Science and **three years of 
 
 **My research focus—missing data and probabilistic modelling—shapes how I work: validate the data, test assumptions, and explain limitations.**
 
+## Start here
+
+| If you’re interested in… | Start with |
+| :--- | :--- |
+| Business analytics and operational KPIs | [DataCo dashboard](https://moulayid.github.io/DataCo-Global-Supply-Chain-Analytics/) |
+| Statistics and sports performance | [Formula 1 analytics](https://github.com/MOULAYID/Formula-1-World-Championship) |
+| Financial modelling and interactive scenarios | [Real Madrid analytics](https://moulayid.github.io/real-madrid-analytics/) |
+| Applied AI and learning tools | [NoteRelay](https://github.com/MOULAYID/NoteRelay) |
+| Missing data and Bayesian networks | [Research code](https://github.com/MOULAYID/data_generation_pyAgrum) |
+
+**Follow [@MOULAYID](https://github.com/MOULAYID) for Python and SQL analytics projects, dashboard updates, and applied AI experiments.** If you try a project, feedback through its Issues tab is welcome.
+
 ## Featured projects
 
 ### 01 · DataCo — Supply Chain Analytics
@@ -75,6 +87,7 @@ A financial analytics project covering revenue and cost trends, investment scena
 
 | Project | Focus |
 | :--- | :--- |
+| **[NoteRelay · Lecture Audio to Study Notes](https://github.com/MOULAYID/NoteRelay)** | **Preview prototype.** Chrome extension for saved audio, Gemini transcription, timestamped study notes, and multi-chapter PDF exports. |
 | **[GridPulse · Energy Analytics](https://github.com/MOULAYID/gridpulse-energy-forecasting-analytics)** | **In progress.** French electricity demand; roadmap includes API ingestion, quality checks, PostgreSQL, forecasting, and Power BI. |
 | **[Incomplete Data Generation · pyAgrum](https://github.com/MOULAYID/data_generation_pyAgrum)** | Bayesian-network simulation of MCAR, MAR, and MNAR missingness; probabilistic databases and distribution-based evaluation. |
 | **[Alphagene](https://github.com/MOULAYID/Alphagene)** | Experimental genetic algorithms applied to reinforcement learning. |
@@ -119,10 +132,12 @@ That experience connects directly to my interests in **data reliability, reprodu
 
 I’m interested in **Data Analyst and Analytics Engineer roles**, remote opportunities, freelance analytics missions, and collaborations on dashboards and data quality.
 
-For now, you can connect with me through **[GitHub](https://github.com/MOULAYID)** or explore **[all my public repositories](https://github.com/MOULAYID?tab=repositories&type=public)**.
+You can connect with me through **[GitHub](https://github.com/MOULAYID)** or explore **[all my public repositories](https://github.com/MOULAYID?tab=repositories&type=public)**.
 
 ---
 
 <p align="center">
   <sub>Reliable data. Clear dashboards. Better-informed decisions.</sub>
 </p>
+
+<!-- Layout references: rahuldkjain/github-profile-readme-generator and EddieHubCommunity/awesome-github-profiles. Original project descriptions and existing visual assets retained. -->

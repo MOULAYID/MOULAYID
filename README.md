@@ -24,6 +24,7 @@ I’m a **Data Analyst** with a Master’s in Data Science and **three years of 
 | Business analytics and operational KPIs | [DataCo dashboard](https://moulayid.github.io/DataCo-Global-Supply-Chain-Analytics/) |
 | Statistics and sports performance | [Formula 1 analytics](https://github.com/MOULAYID/Formula-1-World-Championship) |
 | Financial modelling and interactive scenarios | [Real Madrid analytics](https://moulayid.github.io/real-madrid-analytics/) |
+| Crypto market microstructure and latency simulation | [BTC Market Lab](https://btc-market-lab.onrender.com) |
 | Applied AI and learning tools | [NoteRelay](https://github.com/MOULAYID/NoteRelay) |
 | Missing data and Bayesian networks | [Research code](https://github.com/MOULAYID/data_generation_pyAgrum) |
 
@@ -83,10 +84,29 @@ A financial analytics project covering revenue and cost trends, investment scena
 
 [**Explore project ↗**](https://github.com/MOULAYID/real-madrid-analytics) · [Analytics notebook](https://github.com/MOULAYID/real-madrid-analytics/blob/main/notebooks/real_madrid_financial_intelligence.ipynb)
 
+---
+
+### 04 · BTC Market Lab — Latency & Prediction Market Simulator
+
+**Business question:** How do execution delay, order size, and depth liquidity impact trading between spot Bitcoin price surges and prediction market order books?
+
+<!-- preview:btcmarketlab -->
+
+<a href="https://btc-market-lab.onrender.com"><img src="./assets/previews/btc-market-lab.png" alt="Actual browser capture of the BTC Market Lab terminal" width="100%" /></a>
+
+<sub>Actual dashboard capture · <a href="https://btc-market-lab.onrender.com">Open live terminal ↗</a></sub>
+
+An interactive research terminal and deterministic replay engine comparing Binance BTC/USDT spot moves against Polymarket binary order books with millisecond precision, animated graph telemetry, and strict paper P&L accounting.
+
+`Python` `FastAPI` `WebSockets` `React` `TypeScript`
+
+[**Open live dashboard ↗**](https://btc-market-lab.onrender.com) · [Explore code & methodology](https://github.com/MOULAYID/btc-market-lab)
+
 ## Project catalogue
 
 | Project | Focus |
 | :--- | :--- |
+| **[BTC Market Lab · Crypto Latency Terminal](https://github.com/MOULAYID/btc-market-lab)** | Real-time Binance spot signals vs Polymarket order books, deterministic A/B replay, and paper P&L accounting with FastAPI and React. |
 | **[NoteRelay · Lecture Audio to Study Notes](https://github.com/MOULAYID/NoteRelay)** | **Preview prototype.** Chrome extension for saved audio, Gemini transcription, timestamped study notes, and multi-chapter PDF exports. |
 | **[GridPulse · Energy Analytics](https://github.com/MOULAYID/gridpulse-energy-forecasting-analytics)** | **In progress.** French electricity demand; roadmap includes API ingestion, quality checks, PostgreSQL, forecasting, and Power BI. |
 | **[Incomplete Data Generation · pyAgrum](https://github.com/MOULAYID/data_generation_pyAgrum)** | Bayesian-network simulation of MCAR, MAR, and MNAR missingness; probabilistic databases and distribution-based evaluation. |

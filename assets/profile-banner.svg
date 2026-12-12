@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
-<title id="title">MOULAYID — Data Analyst</title><desc id="desc">SQL, Python, Power BI and Machine Learning. Reliable data. Clear decisions.</desc>
+<title id="title">MOULAYID — Data Scientist · Data Engineer · Data Analyst</title><desc id="desc">SQL, Python, Power BI and Machine Learning. Reliable data. Clear decisions.</desc>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#142D42"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#B9E5EA" stroke-opacity=".05"/></pattern></defs>
 <rect width="1280" height="320" rx="24" fill="url(#bg)"/><rect width="1280" height="320" rx="24" fill="url(#grid)"/>
 <rect x="54" y="48" width="4" height="221" rx="2" fill="#2DD4BF"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="82" y="76" fill="#5EEAD4" font-size="14" font-weight="700" letter-spacing="4">DATA • ANALYTICS • RESEARCH</text>
 <text x="80" y="144" fill="#F8FAFC" font-size="56" font-weight="700" letter-spacing="-1">MOULAYID</text>
-<text x="82" y="188" fill="#D5E4F0" font-size="27">Data Analyst</text>
+<text x="82" y="188" fill="#D5E4F0" font-size="24">Data Scientist · Data Engineer · Data Analyst</text>
 <text x="82" y="226" fill="#94ADBF" font-size="18">SQL · Python · Power BI · Machine Learning</text>
 <text x="82" y="264" fill="#5EEAD4" font-size="17">Reliable data. Clear decisions.</text>
 </g>

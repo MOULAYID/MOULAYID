@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="MOULAYID — Data Analyst. SQL, Python, Power BI and Machine Learning." width="100%" />
+  <img src="./assets/profile-banner.svg" alt="MOULAYID — Data Scientist · Data Engineer · Data Analyst." width="100%" />
 </p>
 
 <p align="center">
@@ -13,9 +13,9 @@
   <a href="#opportunities"><img src="https://img.shields.io/badge/LET'S_CONNECT-142D42?style=for-the-badge" alt="Opportunities and contact" /></a>
 </p>
 
-I’m a **Data Analyst** with a Master’s in Data Science and **three years of applied data research at LIMOS, Université Clermont Auvergne**. I build Python and SQL workflows, analyse complex datasets, and communicate findings through dashboards.
+I build Python and SQL pipelines, develop statistical models, and turn findings into dashboards and decision tools. I hold a **Master’s in Data Science** and spent **three years in applied research at LIMOS, Université Clermont Auvergne**, studying missing data and probabilistic modelling.
 
-**My research focus—missing data and probabilistic modelling—shapes how I work: validate the data, test assumptions, and explain limitations.**
+My projects span supply-chain and financial analytics, sports performance modelling, and open-source SQL testing. The projects below include interactive dashboards, research code, and tools for reproducible data work.
 
 ## Start here
 
@@ -163,7 +163,7 @@ That experience connects directly to my interests in **data reliability, reprodu
 
 ## Opportunities
 
-I’m interested in **Data Analyst and Analytics Engineer roles**, remote opportunities, freelance analytics missions, and collaborations on dashboards and data quality.
+I’m interested in **data science, data engineering, and analytics roles**, remote opportunities, freelance analytics missions, and collaborations on dashboards and data quality.
 
 You can connect with me through **[GitHub](https://github.com/MOULAYID)** or explore **[all my public repositories](https://github.com/MOULAYID?tab=repositories&type=public)**.
 

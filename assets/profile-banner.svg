@@ -1,19 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-labelledby="title desc">
-<title id="title">MOULAYID — Data Scientist · Data Engineer · Data Analyst</title><desc id="desc">SQL, Python, Power BI and Machine Learning. Reliable data. Clear decisions.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#142D42"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#B9E5EA" stroke-opacity=".05"/></pattern></defs>
-<rect width="1280" height="320" rx="24" fill="url(#bg)"/><rect width="1280" height="320" rx="24" fill="url(#grid)"/>
-<rect x="54" y="48" width="4" height="221" rx="2" fill="#2DD4BF"/>
-<g font-family="Segoe UI,Arial,sans-serif">
-<text x="82" y="76" fill="#5EEAD4" font-size="14" font-weight="700" letter-spacing="4">DATA • ANALYTICS • RESEARCH</text>
-<text x="80" y="144" fill="#F8FAFC" font-size="56" font-weight="700" letter-spacing="-1">MOULAYID</text>
-<text x="82" y="188" fill="#D5E4F0" font-size="24">Data Scientist · Data Engineer · Data Analyst</text>
-<text x="82" y="226" fill="#94ADBF" font-size="18">SQL · Python · Power BI · Machine Learning</text>
-<text x="82" y="264" fill="#5EEAD4" font-size="17">Reliable data. Clear decisions.</text>
-</g>
-<g transform="translate(870 58)" fill="none" stroke="#2DD4BF">
-<rect width="340" height="204" rx="18" fill="#102537" stroke-opacity=".3"/>
-<path d="M30 45H310M30 92H310M30 139H310M30 174H310" stroke="#254255" stroke-width="1"/>
-<g fill="#224A60" stroke="none"><rect x="35" y="132" width="27" height="42" rx="4"/><rect x="79" y="110" width="27" height="64" rx="4"/><rect x="123" y="121" width="27" height="53" rx="4"/><rect x="167" y="79" width="27" height="95" rx="4"/><rect x="211" y="94" width="27" height="80" rx="4"/><rect x="255" y="52" width="27" height="122" rx="4"/></g>
-<path d="M48 117L92 92L136 103L180 61L224 76L268 32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<g fill="#5EEAD4" stroke="#102537" stroke-width="3"><circle cx="48" cy="117" r="5"/><circle cx="92" cy="92" r="5"/><circle cx="136" cy="103" r="5"/><circle cx="180" cy="61" r="5"/><circle cx="224" cy="76" r="5"/><circle cx="268" cy="32" r="5"/></g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title description">
+  <title id="title">Moulay Idris Daouadi</title>
+  <desc id="description">Data Scientist, Data Engineer, and Data Analyst. Python and SQL pipelines, statistical modelling, and dashboards.</desc>
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#0B1423"/>
+      <stop offset="1" stop-color="#143248"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1278" height="358" rx="26" fill="url(#background)" stroke="#345366" stroke-width="2"/>
+  <path d="M66 99v159" stroke="#52DDC5" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="100" y="141" fill="#F3F8FC" font-size="66" font-weight="700" letter-spacing="-1.8">Moulay Idris Daouadi</text>
+    <text x="102" y="202" fill="#67E7D1" font-size="36" font-weight="600">Data Scientist · Data Engineer · Data Analyst</text>
+    <text x="102" y="250" fill="#C5D8E6" font-size="28">Python &amp; SQL pipelines · Statistical modelling · Dashboards</text>
+  </g>
+  <g aria-hidden="true">
+    <path d="M957 108h245m-245 48h245m-245 48h245m-245 48h245" fill="none" stroke="#51758A" stroke-opacity=".42"/>
+    <g fill="#39868B" fill-opacity=".54">
+      <rect x="976" y="205" width="29" height="47" rx="5"/>
+      <rect x="1032" y="176" width="29" height="76" rx="5"/>
+      <rect x="1088" y="187" width="29" height="65" rx="5"/>
+      <rect x="1144" y="139" width="29" height="113" rx="5"/>
+    </g>
+    <path d="M990 189l56-34 56 13 56-52" fill="none" stroke="#66DBCB" stroke-opacity=".85" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#90E9DC">
+      <circle cx="990" cy="189" r="4"/>
+      <circle cx="1046" cy="155" r="4"/>
+      <circle cx="1102" cy="168" r="4"/>
+      <circle cx="1158" cy="116" r="4"/>
+    </g>
+  </g>
+</svg>

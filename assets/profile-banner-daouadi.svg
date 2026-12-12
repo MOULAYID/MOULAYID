@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title description">
+  <title id="title">Moulay Idris DAOUADI</title>
+  <desc id="description">Data Scientist, Data Engineer, and Data Analyst. Python and SQL pipelines, statistical modelling, and dashboards.</desc>
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#0B1423"/>
+      <stop offset="1" stop-color="#143248"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1278" height="358" rx="26" fill="url(#background)" stroke="#345366" stroke-width="2"/>
+  <path d="M66 99v159" stroke="#52DDC5" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="100" y="141" fill="#F3F8FC" font-size="66" font-weight="700" letter-spacing="-1.8">Moulay Idris DAOUADI</text>
+    <text x="102" y="202" fill="#67E7D1" font-size="36" font-weight="600">Data Scientist · Data Engineer · Data Analyst</text>
+    <text x="102" y="250" fill="#C5D8E6" font-size="28">Python &amp; SQL pipelines · Statistical modelling · Dashboards</text>
+  </g>
+  <g aria-hidden="true">
+    <path d="M957 108h245m-245 48h245m-245 48h245m-245 48h245" fill="none" stroke="#51758A" stroke-opacity=".42"/>
+    <g fill="#39868B" fill-opacity=".54">
+      <rect x="976" y="205" width="29" height="47" rx="5"/>
+      <rect x="1032" y="176" width="29" height="76" rx="5"/>
+      <rect x="1088" y="187" width="29" height="65" rx="5"/>
+      <rect x="1144" y="139" width="29" height="113" rx="5"/>
+    </g>
+    <path d="M990 189l56-34 56 13 56-52" fill="none" stroke="#66DBCB" stroke-opacity=".85" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#90E9DC">
+      <circle cx="990" cy="189" r="4"/>
+      <circle cx="1046" cy="155" r="4"/>
+      <circle cx="1102" cy="168" r="4"/>
+      <circle cx="1158" cy="116" r="4"/>
+    </g>
+  </g>
+</svg>

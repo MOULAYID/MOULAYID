@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="MOULAYID — Data Scientist · Data Engineer · Data Analyst." width="100%" />
+  <img src="./assets/profile-banner-daouadi.svg" alt="Moulay Idris DAOUADI — Data Scientist · Data Engineer · Data Analyst." width="100%" />
 </p>
 
 <p align="center">

@@ -21,6 +21,7 @@ I’m a **Data Analyst** with a Master’s in Data Science and **three years of 
 
 | If you’re interested in… | Start with |
 | :--- | :--- |
+| SQL regression testing and data quality | [SQLCountercase](https://github.com/MOULAYID/sqlcountercase#find-and-replay-a-sql-regression) |
 | Business analytics and operational KPIs | [DataCo dashboard](https://moulayid.github.io/DataCo-Global-Supply-Chain-Analytics/) |
 | Statistics and sports performance | [Formula 1 analytics](https://github.com/MOULAYID/Formula-1-World-Championship) |
 | Financial modelling and interactive scenarios | [Real Madrid analytics](https://moulayid.github.io/real-madrid-analytics/) |
@@ -101,6 +102,18 @@ An interactive research terminal and deterministic replay engine comparing Binan
 `Python` `FastAPI` `WebSockets` `React` `TypeScript`
 
 [**Open live dashboard ↗**](https://btc-market-lab.onrender.com) · [Explore code & methodology](https://github.com/MOULAYID/btc-market-lab)
+
+---
+
+### 05 · SQLCountercase — SQL Regression Testing
+
+**Engineering question:** Can a SQL rewrite change the results of a report or data model?
+
+I built SQLCountercase to compare two queries on small synthetic datasets. When their results differ, it saves the data and query results in a witness file you can replay locally. Try the quickstart to see how one NULL value makes `COUNT(*)` return 1 and `COUNT(value)` return 0.
+
+`SQL` `Python` `SQLite` `dbt`
+
+[**Run the quickstart ↗**](https://github.com/MOULAYID/sqlcountercase#find-and-replay-a-sql-regression) · [Browse source](https://github.com/MOULAYID/sqlcountercase) · [Install from PyPI](https://pypi.org/project/sqlcountercase/)
 
 ## Project catalogue
 

@@ -15,12 +15,13 @@
 
 I build Python and SQL pipelines, develop statistical models, and turn findings into dashboards and decision tools. I hold a **Master’s in Data Science** and spent **three years in applied research at LIMOS, Université Clermont Auvergne**, studying missing data and probabilistic modelling.
 
-My projects span supply-chain and financial analytics, sports performance modelling, and open-source SQL testing. The projects below include interactive dashboards, research code, and tools for reproducible data work.
+My portfolio covers Power BI reporting, supply chain and financial analytics, sports performance modelling, and open-source SQL testing. Each featured project links to its code and explains the data or assumptions behind the results.
 
 ## Start here
 
 | If you’re interested in… | Start with |
 | :--- | :--- |
+| Power BI dashboards and KPI modeling | [Power BI Business Dashboards](https://github.com/MOULAYID/power-bi-business-dashboards) |
 | SQL regression testing and data quality | [SQLCountercase](https://github.com/MOULAYID/sqlcountercase#find-and-replay-a-sql-regression) |
 | Business analytics and operational KPIs | [DataCo dashboard](https://moulayid.github.io/DataCo-Global-Supply-Chain-Analytics/) |
 | Statistics and sports performance | [Formula 1 analytics](https://github.com/MOULAYID/Formula-1-World-Championship) |
@@ -33,7 +34,19 @@ My projects span supply-chain and financial analytics, sports performance modell
 
 ## Featured projects
 
-### 01 · DataCo — Supply Chain Analytics
+### 01 · Power BI Business Dashboards
+
+Four interactive reports cover **finance, HR, marketing, and supply chain**. The portfolio includes Power BI Project files, synthetic data, DAX validation queries, and report walkthroughs. Explore budget variance, workforce snapshots, campaign efficiency, and delivery performance.
+
+<a href="https://github.com/MOULAYID/power-bi-business-dashboards"><img src="https://raw.githubusercontent.com/MOULAYID/power-bi-business-dashboards/main/assets/finance.png" alt="Power BI Finance Performance dashboard showing revenue, operating expenses, operating profit, and margin" width="100%" /></a>
+
+`Power BI` `Power Query` `DAX` `Data modelling`
+
+[**Explore all four dashboards**](https://github.com/MOULAYID/power-bi-business-dashboards) · [Finance case study](https://github.com/MOULAYID/power-bi-business-dashboards/tree/main/reports/finance)
+
+---
+
+### 02 · DataCo — Supply Chain Analytics
 
 **Business question:** Where do sales, profitability, and delivery performance reveal opportunities for improvement?
 
@@ -51,7 +64,7 @@ A portfolio project combining Python data preparation, statistical analysis, and
 
 ---
 
-### 02 · Formula 1 — Performance Intelligence
+### 03 · Formula 1 — Performance Intelligence
 
 **Business question:** How do drivers, constructors, circuits, and race strategies compare across Formula 1 history?
 
@@ -69,7 +82,7 @@ A Streamlit analytics project with historical performance comparisons, circuit a
 
 ---
 
-### 03 · Real Madrid — Financial Analytics
+### 04 · Real Madrid — Financial Analytics
 
 **Business question:** How do revenue, costs, and squad investment shape a football club’s financial performance?
 
@@ -87,7 +100,7 @@ A financial analytics project covering revenue and cost trends, investment scena
 
 ---
 
-### 04 · BTC Market Lab — Latency & Prediction Market Simulator
+### 05 · BTC Market Lab — Latency & Prediction Market Simulator
 
 **Business question:** How do execution delay, order size, and depth liquidity impact trading between spot Bitcoin price surges and prediction market order books?
 
@@ -105,7 +118,7 @@ An interactive research terminal and deterministic replay engine comparing Binan
 
 ---
 
-### 05 · SQLCountercase — SQL Regression Testing
+### 06 · SQLCountercase — SQL Regression Testing
 
 **Engineering question:** Can a SQL rewrite change the results of a report or data model?
 
